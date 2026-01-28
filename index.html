@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HavenStay | Luxury Hotel Booking</title>
+
+  <!-- Remix Icon -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+ <header class="header">
+  <nav class="nav container">
+    
+    <!-- Logo -->
+    <a href="#" class="nav__logo">
+      <i class="ri-hotel-line"></i>
+      HavenStay
+    </a>
+
+    <!-- Navigation Menu -->
+    <div class="nav__menu" id="nav-menu">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#rooms" class="nav__link">Rooms</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#contact" class="nav__link nav__cta">Book Now</a></li>
+      </ul>
+
+      <!-- Close Button -->
+      <div class="nav__close" id="nav-close">
+        <i class="ri-close-line"></i>
+      </div>
+    </div>
+
+    <!-- Toggle Button -->
+    <div class="nav__toggle" id="nav-toggle">
+      <i class="ri-menu-3-line"></i>
+    </div>
+
+  </nav>
+</header>
+
+<section class="hero section" id="home">
+  <div class="hero__container container">
+
+    <!-- Hero Content -->
+    <div class="hero__content">
+      <span class="hero__subtitle">Luxury • Comfort • Experience</span>
+      <h1 class="hero__title">
+        Discover Your Perfect Stay <br />
+        At HavenStay Hotel
+      </h1>
+      <p class="hero__description">
+        Experience world-class hospitality, elegant rooms, and unforgettable moments
+        designed for your comfort.
+      </p>
+    </div>
+
+    <!-- Booking Form -->
+    <form class="booking">
+      <div class="booking__group">
+        <label>Check In</label>
+        <input type="date" />
+      </div>
+
+      <div class="booking__group">
+        <label>Check Out</label>
+        <input type="date" />
+      </div>
+
+      <div class="booking__group">
+        <label>Guests</label>
+        <select>
+          <option>1 Adult</option>
+          <option>2 Adults</option>
+          <option>3 Adults</option>
+          <option>4 Adults</option>
+        </select>
+      </div>
+
+      <button type="submit" class="booking__btn">
+        <i class="ri-search-line"></i>
+        Check Availability
+      </button>
+    </form>
+
+  </div>
+</section>
+
+<section class="rooms section" id="rooms">
+  <div class="container">
+
+    <div class="section__header">
+      <span class="section__subtitle">Our Rooms</span>
+      <h2 class="section__title">Featured Luxury Rooms</h2>
+    </div>
+
+    <div class="rooms__grid">
+
+      <!-- Room Card 1 -->
+      <article class="room">
+        <div class="room__image">
+          <img src="assets/images/room-1.jpg" alt="Deluxe Room" />
+          <span class="room__price">$180 / night</span>
+        </div>
+
+        <div class="room__content">
+          <h3 class="room__title">Deluxe Room</h3>
+          <p class="room__description">
+            Elegant design with city view, king-size bed, and modern comfort.
+          </p>
+
+          <ul class="room__features">
+            <li><i class="ri-hotel-bed-line"></i> King Bed</li>
+            <li><i class="ri-wifi-line"></i> Free Wi-Fi</li>
+            <li><i class="ri-tv-line"></i> Smart TV</li>
+          </ul>
+
+          <a href="#" class="room__btn">View Details</a>
+        </div>
+      </article>
+
+      <!-- Room Card 2 -->
+      <article class="room">
+        <div class="room__image">
+          <img src="assets/images/room-2.jpg" alt="Executive Suite" />
+          <span class="room__price">$250 / night</span>
+        </div>
+
+        <div class="room__content">
+          <h3 class="room__title">Executive Suite</h3>
+          <p class="room__description">
+            Spacious suite with premium amenities and panoramic views.
+          </p>
+
+          <ul class="room__features">
+            <li><i class="ri-hotel-bed-line"></i> Queen Bed</li>
+            <li><i class="ri-coffee-line"></i> Breakfast</li>
+            <li><i class="ri-service-line"></i> Room Service</li>
+          </ul>
+
+          <a href="#" class="room__btn">View Details</a>
+        </div>
+      </article>
+
+      <!-- Room Card 3 -->
+      <article class="room">
+        <div class="room__image">
+          <img src="assets/images/room-3.jpg" alt="Presidential Suite" />
+          <span class="room__price">$420 / night</span>
+        </div>
+
+        <div class="room__content">
+          <h3 class="room__title">Presidential Suite</h3>
+          <p class="room__description">
+            Ultimate luxury experience with private lounge and top-tier service.
+          </p>
+
+          <ul class="room__features">
+            <li><i class="ri-vip-diamond-line"></i> VIP Lounge</li>
+            <li><i class="ri-spa-line"></i> Spa Access</li>
+            <li><i class="ri-shield-star-line"></i> 24/7 Security</li>
+          </ul>
+
+          <a href="#" class="room__btn">View Details</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="about section" id="about">
+  <div class="about__container container">
+
+    <!-- About Images -->
+    <div class="about__images">
+      <img src="assets/images/about-1.jpg" alt="Hotel Interior" class="about__img about__img--one" />
+      <img src="assets/images/about-2.jpg" alt="Luxury Suite" class="about__img about__img--two" />
+    </div>
+
+    <!-- About Content -->
+    <div class="about__content">
+      <span class="section__subtitle">About HavenStay</span>
+      <h2 class="section__title">
+        A World-Class Hotel <br />
+        Designed for Your Comfort
+      </h2>
+
+      <p class="about__description">
+        HavenStay is more than a hotel — it is a destination where elegance,
+        comfort, and personalized service come together. From luxurious rooms
+        to exceptional hospitality, every detail is crafted to exceed expectations.
+      </p>
+
+      <ul class="about__stats">
+        <li>
+          <h3>15+</h3>
+          <span>Years of Excellence</span>
+        </li>
+        <li>
+          <h3>250+</h3>
+          <span>Luxury Rooms</span>
+        </li>
+        <li>
+          <h3>98%</h3>
+          <span>Guest Satisfaction</span>
+        </li>
+      </ul>
+
+      <a href="#" class="about__btn">Explore More</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="services section" id="services">
+  <div class="container">
+
+    <div class="section__header">
+      <span class="section__subtitle">Our Services</span>
+      <h2 class="section__title">Premium Amenities & Services</h2>
+    </div>
+
+    <div class="services__grid">
+
+      <article class="service">
+        <i class="ri-hotel-line"></i>
+        <h3>Luxury Rooms</h3>
+        <p>
+          Elegantly designed rooms with modern comfort and breathtaking views.
+        </p>
+      </article>
+
+      <article class="service">
+        <i class="ri-restaurant-line"></i>
+        <h3>Fine Dining</h3>
+        <p>
+          World-class chefs offering exquisite local and international cuisine.
+        </p>
+      </article>
+
+      <article class="service">
+      <i class="ri-customer-service-2-line"></i>
+        <h3>Spa & Wellness</h3>
+        <p>
+          Relax and rejuvenate with our premium spa and wellness treatments.
+        </p>
+      </article>
+
+      <article class="service">
+        <i class="ri-customer-service-2-line"></i>
+        <h3>Swimming Pool</h3>
+        <p>
+          Enjoy our temperature-controlled pool with luxury lounging areas.
+        </p>
+      </article>
+
+      <article class="service">
+        <i class="ri-car-line"></i>
+        <h3>Airport Pickup</h3>
+        <p>
+          Complimentary airport transfers for a stress-free arrival.
+        </p>
+      </article>
+
+      <article class="service">
+        <i class="ri-customer-service-2-line"></i>
+        <h3>24/7 Support</h3>
+        <p>
+          Dedicated concierge service available around the clock.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="gallery section" id="gallery">
+  <div class="container">
+
+    <div class="section__header">
+      <span class="section__subtitle">Gallery</span>
+      <h2 class="section__title">Explore Our Hotel</h2>
+    </div>
+
+    <div class="gallery__grid">
+      <div class="gallery__item">
+        <img src="assets/images/gallery-1.jpg" alt="Hotel Lobby" />
+      </div>
+
+      <div class="gallery__item">
+        <img src="assets/images/gallery-2.jpg" alt="Luxury Room" />
+      </div>
+
+      <div class="gallery__item">
+        <img src="assets/images/gallery-3.jpg" alt="Swimming Pool" />
+      </div>
+
+      <div class="gallery__item">
+        <img src="assets/images/gallery-4.jpg" alt="Restaurant" />
+      </div>
+
+      <div class="gallery__item">
+        <img src="assets/images/gallery-5.jpg" alt="Spa & Wellness" />
+      </div>
+
+      <div class="gallery__item">
+        <img src="assets/images/gallery-6.jpg" alt="Hotel Exterior" />
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+
+    <div class="section__header">
+      <span class="section__subtitle">Testimonials</span>
+      <h2 class="section__title">What Our Guests Say</h2>
+    </div>
+
+    <div class="testimonials__grid">
+
+      <!-- Testimonial 1 -->
+      <article class="testimonial">
+        <p class="testimonial__text">
+          “HavenStay exceeded all my expectations. The rooms were stunning, and
+          the service was exceptional from start to finish.”
+        </p>
+
+        <div class="testimonial__user">
+          <img src="assets/images/user-1.jpg" alt="Guest photo" />
+          <div>
+            <h4>Emily Johnson</h4>
+            <span>Business Traveler</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Testimonial 2 -->
+      <article class="testimonial">
+        <p class="testimonial__text">
+          “One of the best hotel experiences I’ve ever had. The spa and dining
+          options were absolutely world-class.”
+        </p>
+
+        <div class="testimonial__user">
+          <img src="assets/images/user-2.jpg" alt="Guest photo" />
+          <div>
+            <h4>Michael Brown</h4>
+            <span>Vacation Guest</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Testimonial 3 -->
+      <article class="testimonial">
+        <p class="testimonial__text">
+          “Beautiful ambiance, friendly staff, and perfect location. I’ll
+          definitely be returning.”
+        </p>
+
+        <div class="testimonial__user">
+          <img src="assets/images/user-3.jpg" alt="Guest photo" />
+          <div>
+            <h4>Sophia Martinez</h4>
+            <span>Couple Getaway</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="offers section" id="offers">
+  <div class="container">
+
+    <div class="section__header">
+      <span class="section__subtitle">Special Offers</span>
+      <h2 class="section__title">Exclusive Deals for Our Guests</h2>
+    </div>
+
+    <div class="offers__grid">
+
+      <!-- Offer 1 -->
+      <article class="offer">
+        <div class="offer__image">
+          <img src="assets/images/offer-1.jpg" alt="Weekend Getaway" />
+          <span class="offer__badge">20% Off</span>
+        </div>
+
+        <div class="offer__content">
+          <h3 class="offer__title">Weekend Getaway</h3>
+          <p class="offer__description">
+            Enjoy a 2-night stay with complimentary breakfast and spa access.
+          </p>
+          <span class="offer__price">$320 <s>$400</s></span>
+          <a href="#" class="offer__btn">Book Now</a>
+        </div>
+      </article>
+
+      <!-- Offer 2 -->
+      <article class="offer">
+        <div class="offer__image">
+          <img src="assets/images/offer-2.jpg" alt="Romantic Escape" />
+          <span class="offer__badge">15% Off</span>
+        </div>
+
+        <div class="offer__content">
+          <h3 class="offer__title">Romantic Escape</h3>
+          <p class="offer__description">
+            Perfect for couples — luxury suite, dinner, and champagne included.
+          </p>
+          <span class="offer__price">$450 <s>$530</s></span>
+          <a href="#" class="offer__btn">Book Now</a>
+        </div>
+      </article>
+
+      <!-- Offer 3 -->
+      <article class="offer">
+        <div class="offer__image">
+          <img src="assets/images/offer-3.jpg" alt="Family Package" />
+          <span class="offer__badge">25% Off</span>
+        </div>
+
+        <div class="offer__content">
+          <h3 class="offer__title">Family Package</h3>
+          <p class="offer__description">
+            3-night stay with kids’ activities and family dining included.
+          </p>
+          <span class="offer__price">$600 <s>$800</s></span>
+          <a href="#" class="offer__btn">Book Now</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+<section class="contact section" id="contact">
+  <div class="container">
+
+    <div class="section__header">
+      <span class="section__subtitle">Get in Touch</span>
+      <h2 class="section__title">Book Your Stay or Ask a Question</h2>
+    </div>
+
+    <div class="contact__grid">
+
+      <!-- Contact Form -->
+      <form class="contact__form">
+        <div class="contact__group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Your Name" required />
+        </div>
+
+        <div class="contact__group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Your Email" required />
+        </div>
+
+        <div class="contact__group">
+          <label for="message">Message / Special Requests</label>
+          <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+        </div>
+
+        <button type="submit" class="contact__btn">
+          <i class="ri-send-plane-line"></i> Send Message
+        </button>
+      </form>
+
+      <!-- Booking CTA Card -->
+      <div class="contact__cta">
+        <h3>Ready to Book?</h3>
+        <p>Check availability and secure your luxury stay today!</p>
+        <a href="#home" class="contact__cta-btn">
+          <i class="ri-calendar-line"></i> Check Availability
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<footer class="footer section">
+  <div class="container footer__container">
+
+    <!-- About / Branding -->
+    <div class="footer__brand">
+      <h2 class="footer__logo">HavenStay</h2>
+      <p>
+        Luxury hospitality, unforgettable experiences, and world-class service.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer__links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer__contact">
+      <h4>Contact Us</h4>
+      <p><i class="ri-map-pin-line"></i> 123 Luxury St, Ilorin City, Nigeria</p>
+      <p><i class="ri-phone-line"></i> +234 705 123 4425</p>
+      <p><i class="ri-mail-line"></i> contact@havenstay.com</p>
+    </div>
+
+    <!-- Newsletter & Social -->
+    <div class="footer__newsletter">
+      <h4>Newsletter</h4>
+      <p>Subscribe for exclusive offers and news.</p>
+      <form class="newsletter__form">
+        <input type="email" placeholder="Your Email" required />
+        <button type="submit"><i class="ri-send-plane-line"></i></button>
+      </form>
+      <div class="footer__socials">
+        <a href="#"><i class="ri-facebook-fill"></i></a>
+        <a href="#"><i class="ri-instagram-line"></i></a>
+        <a href="#"><i class="ri-twitter-fill"></i></a>
+        <a href="#"><i class="ri-linkedin-fill"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer__copy">
+    <p>&copy; 2026 HavenStay. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+
+  <!-- ScrollReveal -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <!-- Main JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
